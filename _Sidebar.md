@@ -1,4 +1,4 @@
-- [Главная](https://github.com/nPocToI4eJI/wfrp4e-assistant/wiki)
+- [Главная](https://github.com/nPocToI4eJI/wfrp4e-assistant/wiki/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F)
 - [Методы](https://github.com/nPocToI4eJI/wfrp4e-assistant/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D1%8B)
   - [generateBookTitle](https://github.com/nPocToI4eJI/wfrp4e-assistant/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D1%8B#1-generatebooktitletype)
   - [getActorFromUUID](https://github.com/nPocToI4eJI/wfrp4e-assistant/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D1%8B#2-getactorfromuuiduuid)
